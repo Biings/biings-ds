@@ -3,8 +3,11 @@ module.exports = {
         require('postcss-import'),
         require('postcss-preset-env'),
         require('cssnano')({
-            preset: 'default',
-            discardComments: {removeAll: true}
+            preset: ['default', {
+                discardComments: {
+                    removeAll: true
+                }
+            }]
         })
     ]
 }
