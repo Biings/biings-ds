@@ -7,7 +7,7 @@
 <span class="subtitle is-6 has-text-weight-medium has-text-purple is-uppercase">November 27, 2026</span>
 <h3 class="title is-size-3-touch mt-1 is-family-primary">Version 6.15.03</h3>
 <ul class="list">
-    <li>New icons: `timelines-zoom-g`</li>
+    <li>New icon: `timelines-zoom-g`</li>
     <li>Updating dependencies</li>
 </ul>
 
