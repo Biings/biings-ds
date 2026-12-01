@@ -4,7 +4,7 @@
     "description": "Biings Design System",
     "main": "build/bds.css",
     "scripts": {
-        "sass": "\"node-sass\" --include-path node_modules src/styles/bds.sass src/styles/bds_temporary.css",
+        "sass": "sass --quiet-deps --silence-deprecation=import --load-path=node_modules src/styles/bds.sass src/styles/bds_temporary.css",
         "postcss": "postcss src/styles/bds.css --config src/styles/postcss.config.js -o build/bds.css",
         "copytodoc": "cp build/bds.css docs/bds.css",
         "copycomb": "cp src/styles/.csscomb.json build/",
@@ -33,11 +33,17 @@
         "email": "email@biings.com",
         "url": "https://www.biings.com"
     },
+    "engines": {
+        "node": ">= 20.20.2",
+        "npm": "please-use-yarn",
+        "yarn": ">= 1.22.22"
+    },
     "contributors": [
         "Frédéric Andreae",
         "Juan Ruiz",
         "Mariangel Pereira",
-        "Antoni Blanché"
+        "Antoni Blanché",
+        "Sébastien Léger"
     ],
     "license": "CC-BY-SA-4.0",
     "bugs": {
@@ -51,19 +57,19 @@
     ],
     "devDependencies": {
         "bulma": "^0.9.4",
-        "cssnano": "^7.1.2",
-        "grunt": "^1.6.1",
+        "cssnano": "7.1.9",
+        "grunt": "^1.6.3",
         "grunt-cli": "^1.5.0",
         "grunt-svgmin": "^7.0.0",
         "grunt-svgstore": "^2.0.0",
-        "node-sass": "^9.0.0",
-        "postcss": "^8.5.6",
+        "postcss": "^8.5.33",
         "postcss-cli": "^11.0.1",
         "postcss-import": "^16.1.1",
-        "postcss-preset-env": "^11.0.1"
+        "postcss-preset-env": "^11.6.3",
+        "sass": "^1.108.2"
     },
     "dependencies": {
         "@creativebulma/bulma-tooltip": "^1.2.0",
-        "browserslist": "^4.28.1"
+        "browserslist": "^4.29.6"
     }
 }
