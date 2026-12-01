@@ -2,3 +2,6 @@ node_modules/
 \.DS_Store
 .vscode
 .nova
+
+# Temporary CSS file generated during build
+src/styles/bds_temporary.css*

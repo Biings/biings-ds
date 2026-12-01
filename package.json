@@ -4,7 +4,7 @@
     "description": "Biings Design System",
     "main": "build/bds.css",
     "scripts": {
-        "sass": "sass --load-path=node_modules src/styles/bds.sass src/styles/bds_temporary.css",
+        "sass": "sass --quiet-deps --silence-deprecation=import --load-path=node_modules src/styles/bds.sass src/styles/bds_temporary.css",
         "postcss": "postcss src/styles/bds.css --config src/styles/postcss.config.js -o build/bds.css",
         "copytodoc": "cp build/bds.css docs/bds.css",
         "copycomb": "cp src/styles/.csscomb.json build/",
@@ -33,11 +33,17 @@
         "email": "email@biings.com",
         "url": "https://www.biings.com"
     },
+    "engines": {
+        "node": ">= 20.20.2",
+        "npm": "please-use-yarn",
+        "yarn": ">= 1.22.22"
+    },
     "contributors": [
         "Frédéric Andreae",
         "Juan Ruiz",
         "Mariangel Pereira",
-        "Antoni Blanché"
+        "Antoni Blanché",
+        "Sébastien Léger"
     ],
     "license": "CC-BY-SA-4.0",
     "bugs": {
